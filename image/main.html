@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <nav id="bar">
+            <div id="logo" class="logo"><svg width="340" height="90" viewBox="0 0 340 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dégradé dynamique -->
+    <linearGradient id="trackme-gradient" x1="0" y1="0" x2="0" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1de9b6"/>
+      <stop offset="1" stop-color="#00b2ff"/>
+    </linearGradient>
+    <linearGradient id="trackme-dark" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#01304d"/>
+      <stop offset="1" stop-color="#0091ea"/>
+    </linearGradient>
+  </defs>
+  <!-- Ondes dynamiques autour de la pin -->
+  <ellipse cx="50" cy="45" rx="32" ry="13" fill="none" stroke="url(#trackme-gradient)" stroke-width="3" opacity="0.4"/>
+  <ellipse cx="50" cy="45" rx="24" ry="8" fill="none" stroke="url(#trackme-gradient)" stroke-width="2" opacity="0.6"/>
+  <ellipse cx="50" cy="45" rx="14" ry="4" fill="none" stroke="url(#trackme-gradient)" stroke-width="2"/>
+  <!-- Pin stylisée -->
+  <g>
+    <ellipse cx="50" cy="35" rx="14" ry="18" fill="url(#trackme-gradient)" stroke="#0091ea" stroke-width="2"/>
+    <circle cx="50" cy="35" r="6" fill="#fff" stroke="#0091ea" stroke-width="2"/>
+    <ellipse cx="50" cy="55" rx="3" ry="1.5" fill="#0091ea" opacity="0.17"/>
+    <!-- speed lines à gauche -->
+    <rect x="17" y="33" width="10" height="2" rx="1" fill="url(#trackme-gradient)" opacity="0.7" transform="rotate(-12 17 33)"/>
+    <rect x="20" y="39" width="7" height="1.4" rx="0.7" fill="url(#trackme-gradient)" opacity="0.5" transform="rotate(-8 20 39)"/>
+    <!-- speed lines à droite -->
+    <rect x="73" y="32" width="10" height="2" rx="1" fill="url(#trackme-gradient)" opacity="0.7" transform="rotate(15 73 32)"/>
+    <rect x="75" y="38" width="7" height="1.4" rx="0.7" fill="url(#trackme-gradient)" opacity="0.5" transform="rotate(8 75 38)"/>
+  </g>
+  <!-- Texte stylisé TrackMe -->
+  <text x="75" y="65" font-family="Segoe UI Rounded, Arial Rounded MT Bold, Arial, sans-serif" font-size="48" font-weight="bold" fill="url(#trackme-dark)" letter-spacing="3">Track</text>
+  <text x="210" y="65" font-family="Segoe UI Rounded, Arial Rounded MT Bold, Arial, sans-serif" font-size="48" font-weight="bold" fill="url(#trackme-gradient)" letter-spacing="1">Me</text>
+</svg></div>
+            <label class="menu-icon">
+                    <input type="checkbox">
+                    <div class="toggle">
+                        <span class="top_line common"></span>
+                        <span class="middle_line common"></span>
+                        <span class="bottom_line common"></span>
+                    </div>
+                    <div class="bar">
+                        <h1>Menu</h1>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Products</a></li>
+                            <li><a href="#">Resources</a></li>
+                            <li><a href="#">Contact us</a></li>
+                        </ul>
+                    </div>
+            </label>
+        </nav>
+        <input type="submit" name="bouton" value="Login" class="bouton">
+    </header>    
+    <section id="tracking" class="tracking-section">
+        <div class="container">
+            <h2>Qu'est-ce que le tracking&nbsp;?</h2>
+            <p>
+            Le tracking, ou suivi, désigne l’ensemble des techniques permettant de localiser, surveiller et analyser le déplacement d’un objet, d’un véhicule, d’une personne ou d’une donnée en temps réel ou différé. Grâce à l’évolution des technologies telles que le GPS, les capteurs connectés et l’intelligence artificielle, le tracking est aujourd’hui omniprésent dans de nombreux domaines : logistique pour suivre les colis, sécurité pour localiser des véhicules, santé pour monitorer l’activité physique ou encore marketing pour analyser le comportement des utilisateurs sur le web. Le tracking améliore l’efficacité, optimise la gestion et offre une transparence précieuse, tout en soulevant des questions sur la confidentialité et la protection des données.
+            </p>
+        </div>
+    </section>
+</body>
+</html>

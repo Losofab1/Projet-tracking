@@ -1,0 +1,218 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: rgb(102, 36, 209);
+}
+.logo{
+  position: absolute;
+  top: -1%;
+}
+.toggle{
+    position: absolute;
+    height: 30px; 
+    width: 30px;
+    top: 10%;
+    right: 10%;
+    cursor: pointer;
+    border-radius: 2px;
+    background-color: bisque;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+.toggle .common{
+    position: absolute;
+    height: 2px;
+    width: 20px;
+    right: 20px;
+    background-color: rgb(5, 5, 0);
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+.toggle .top_line{
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+.toggle .middle_line{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.toggle .bottom_line{
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+input{
+    display: none;
+    visibility: hidden;
+    margin-left: 80%;
+    
+}
+.menu-icon {
+    position: absolute;
+    top: 5px;
+    right: 10%;
+    display: inline-block;
+    cursor: pointer;
+    z-index: 200;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+/* Cache la case à cocher */
+.menu-icon input[type="checkbox"] {
+    display: none;
+
+}
+/* Icône burger */
+.toggle {
+    position: absolute;
+    top: 2px;
+    right: 10%;
+    width: 42px;
+    height: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 12px 0 0 10px;
+    transition: 0.3s;
+}
+.common {
+    display: block;
+    height: 5px;
+    width: 100%;
+    background: linear-gradient(90deg,#1de9b6 40%,#00b2ff 100%);
+    border-radius: 3px;
+    transition: 0.3s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+/* Animation du burger en croix */
+.menu-icon input:checked + .toggle .top_line {
+    transform: translateY(13px) rotate(45deg);
+}
+.menu-icon input:checked + .toggle .middle_line {
+    opacity: 0;
+}
+.menu-icon input:checked + .toggle .bottom_line {
+    transform: translateY(-13px) rotate(-45deg);
+}
+
+/* Le menu (bar) */
+.bar {
+    position: absolute;
+    top: 2px;
+    right: 10%;
+    min-width: 220px;
+    max-width: 320px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 32px 0 rgba(0, 178, 255, 0.13), 0 1.5px 6px 0 rgba(0,0,0,0.09);
+    padding: 22px 26px 14px 26px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-18px) scale(0.95);
+    transition: opacity 0.26s, transform 0.29s;
+    z-index: 150;
+}
+.menu-icon input:checked ~ .bar {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+}
+.bar h1 {
+    margin: 0 0 18px 0;
+    color: #00b2ff;
+    font-size: 1.55em;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+.bar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.bar li {
+    margin: 14px 0;
+}
+.bar a {
+    color: #01304d;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.13em;
+    transition: color 0.22s;
+    padding: 4px 0 4px 4px;
+    display: block;
+    border-radius: 4px;
+}
+.bar a:hover,
+.bar a:focus {
+    color: #fff;
+    background: linear-gradient(90deg,#1de9b6 10%,#00b2ff 90%);
+}
+
+/* Améliore la navigation clavier */
+.menu-icon input:focus + .toggle,
+.menu-icon input:focus-visible + .toggle {
+    outline: 2px solid #00b2ff;
+    outline-offset: 4px;
+}
+/*le corps*/
+.tracking-section {
+  padding: 80px 0 50px 0;
+  margin-top: 8%;
+  background: linear-gradient(120deg, #f5fafd 70%, #e3f8ff 100%);
+  border-top: 2px solid #00b2ff15;
+  border-bottom: 2px solid #00b2ff15;
+}
+
+.tracking-section .container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 36px 0 rgba(0,178,255,0.09), 0 1.5px 6px 0 rgba(0,0,0,0.05);
+}
+
+.tracking-section h2 {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 2.1em;
+  font-weight: 700;
+  color: #00b2ff;
+  margin-top: 0;
+  margin-bottom: 18px;
+  letter-spacing: 1.2px;
+  text-align: left;
+}
+
+.tracking-section p {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #01304d;
+  font-size: 1.18em;
+  line-height: 1.7;
+  margin: 0 0 12px 0;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+  text-align: left;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .tracking-section {
+    padding: 34px 0 22px 0;
+  }
+  .tracking-section .container {
+    padding: 0 8vw;
+  }
+  .tracking-section h2 {
+    font-size: 1.35em;
+    text-align: center;
+  }
+  .tracking-section p {
+    font-size: 1em;
+    text-align: left;
+  }
+}

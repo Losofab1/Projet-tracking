@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="css/exo.css">
+    <title>Contact</title>
+</head>
+<body>
+    <nav class="navbar">
+      <div class="logo"><svg width="250" height="80" viewBox="0 0 250 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="250" height="80" rx="20" fill="#F5F6FA"/>
+  <g>
+    <circle cx="40" cy="40" r="18" fill="#007AFF"/>
+    <circle cx="40" cy="40" r="8" fill="white"/>
+    <ellipse cx="40" cy="55" rx="6" ry="12" fill="#007AFF" opacity="0.8"/>
+    <text x="70" y="50" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#212121" font-weight="bold">Tracking</text>
+  </g>
+</svg></div>
+      <div id="re-bar">
+        <input type="search" name="Recherche" placeholder="Recherche" class="sear">
+        <input type="button" name="bouton" value="search" class="arch" >
+      </div>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <ul class="menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </nav>
+  <div class="tech">
+    <center><h1>Contact</h1></center>
+    <div class="nologia">
+        
+      <center><div id="logo" class="logo"><svg width="340" height="90" viewBox="0 0 340 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dégradé dynamique -->
+    <linearGradient id="trackme-gradient" x1="0" y1="0" x2="0" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1de9b6"/>
+      <stop offset="1" stop-color="#00b2ff"/>
+    </linearGradient>
+    <linearGradient id="trackme-dark" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#01304d"/>
+      <stop offset="1" stop-color="#0091ea"/>
+    </linearGradient>
+  </defs>
+  <!-- Ondes dynamiques autour de la pin -->
+  <ellipse cx="50" cy="45" rx="32" ry="13" fill="none" stroke="url(#trackme-gradient)" stroke-width="3" opacity="0.4"/>
+  <ellipse cx="50" cy="45" rx="24" ry="8" fill="none" stroke="url(#trackme-gradient)" stroke-width="2" opacity="0.6"/>
+  <ellipse cx="50" cy="45" rx="14" ry="4" fill="none" stroke="url(#trackme-gradient)" stroke-width="2"/>
+  <!-- Pin stylisée -->
+  <g>
+    <ellipse cx="50" cy="35" rx="14" ry="18" fill="url(#trackme-gradient)" stroke="#0091ea" stroke-width="2"/>
+    <circle cx="50" cy="35" r="6" fill="#fff" stroke="#0091ea" stroke-width="2"/>
+    <ellipse cx="50" cy="55" rx="3" ry="1.5" fill="#0091ea" opacity="0.17"/>
+    <!-- speed lines à gauche -->
+    <rect x="17" y="33" width="10" height="2" rx="1" fill="url(#trackme-gradient)" opacity="0.7" transform="rotate(-12 17 33)"/>
+    <rect x="20" y="39" width="7" height="1.4" rx="0.7" fill="url(#trackme-gradient)" opacity="0.5" transform="rotate(-8 20 39)"/>
+    <!-- speed lines à droite -->
+    <rect x="73" y="32" width="10" height="2" rx="1" fill="url(#trackme-gradient)" opacity="0.7" transform="rotate(15 73 32)"/>
+    <rect x="75" y="38" width="7" height="1.4" rx="0.7" fill="url(#trackme-gradient)" opacity="0.5" transform="rotate(8 75 38)"/>
+  </g>
+  <!-- Texte stylisé TrackMe -->
+  <text x="75" y="60" font-family="Segoe UI Rounded, Arial Rounded MT Bold, Arial, sans-serif" font-size="48" font-weight="bold" fill="url(#trackme-dark)" letter-spacing="3">Track</text>
+  <text x="210" y="60" font-family="Segoe UI Rounded, Arial Rounded MT Bold, Arial, sans-serif" font-size="48" font-weight="bold" fill="url(#trackme-gradient)" letter-spacing="1">Me</text>
+</svg></div></center>
+        <p>
+          TrackMe est conçu pour améliorer l’efficacité opérationnelle des entreprises grâce à l’intégration intelligente des technologies modernes, de l’information et des services.
+        </p>
+        <p id="info">
+          <b>Contactez-nous</b><br>
+          <img src="image/tel.png" alt="" id="icon">- (229 0169330374)<br><br>
+
+          <b>Email</b><br>
+          <img src="image/chat.png" alt="" id="icon">-trackmeservice@gmail.com
+        </p>
+      
+      <form id="registre">
+        <center><h3>Contactez-Service</h3></center>
+          <tr>
+            <td>
+              <label>Nom complet:</label>
+            </td>
+            <td>
+              <input type="text" name="name" required placeholder="votre nom" class="in"><br>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label>Email:</label>
+            </td>
+            <td>
+              <input type="email" name="mail" required placeholder="votre email" class="inp"><br>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label>Service:</label>
+            </td>
+            <td>
+              <input type="text" name="commande" required placeholder="commande" class="inpu"><br>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label>Domaine:</label>
+            </td>
+            <td>
+              <select name="domaine" class="input">
+                <option>Transports & logistiques</option>
+                <option>Constructions</option>
+                <option>Business</option>
+                <option>Entreprises</option>
+                <option>Autres...</option>
+              </select><br>
+              <input type="submit" name="bouton" value="Annuler" id="bt">
+              <input type="submit" name="bouton" value="Valider" id="btn">
+            </td>
+          </tr>
+      </form>
+    </div>
+  </div>
+
+  <div class="carte">
+    <div class="loca">
+      <center><h2 id="loc">Carte geographique</h2></center>
+       <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.055909564481!2d2.420847374690227!3d6.370292924281824!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023540e5c03d8b3%3A0x9c55c71e6d9e9919!2sCotonou%2C%20B%C3%A9nin!5e0!3m2!1sfr!2sbj!4v1692365286424!5m2!1sfr!2sbj" 
+        width="1320" 
+        height="600" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+
+  <footer id="foot">
+    <h4>Coordonnées</h4>
+    <div class="footer1">
+      <image src="image/loc.png" alt="localisation" id="img1">
+      <p2>~ Situé sur networks service</p2>
+      <image src="image/x.png" alt="localisation" id="img2">
+      <p3><a href="#">~ https://twitter x.com</a></p3>
+      <image src="image/phone.png" alt="localisation" id="img3">
+      <p4>~ (+229 0169330473)</p4>
+    </div>
+    <h4 class="titre">Liens de page</h4>
+    <div claas="footer2">
+      <p5>
+       <br> ~~ Home<br>
+        ~~ About<br>
+        ~~ Services<br>
+        ~~ Resources<br>
+        ~~ Contact 
+      </p5>
+    </div>
+    <h4 class="titre1"> TrackMe</h4>
+    <div class="footer3">
+
+    </div>
+  </footer>
+</body>
+</html>
